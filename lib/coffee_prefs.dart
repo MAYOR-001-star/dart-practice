@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_tutorial/reuse.dart';
 
 class CoffeePrefs extends StatefulWidget {
   const CoffeePrefs({super.key});
@@ -29,7 +30,7 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
       children: [
         Row(
           children: [
-            const Text('Strength: '),
+            const Reuse('Strength: '),
             for (int i = 0; i < strength; i++)
               Image.asset(
                 "assets/img/coffee_bean.png",
@@ -51,8 +52,8 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
         ),
         Row(
           children: [
-            const Text('Sugars: '),
-            if (sugar == 0) const Text("No sugars ...."),
+            const Reuse('Sugars: '),
+            if (sugar == 0) const Reuse("No sugars ...."),
             for (int i = 0; i < sugar; i++)
               Image.asset(
                 "assets/img/sugar_cube.png",

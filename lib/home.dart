@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_tutorial/coffee_prefs.dart';
+import 'package:flutter_tutorial/reuse.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -21,7 +22,7 @@ class Home extends StatelessWidget {
           Container(
             color: Colors.brown[200],
             padding: const EdgeInsets.all(20),
-            child: Text("How i like my coffee"),
+            child: Reuse("How i like my coffee")
           ),
           Container(
             color: Colors.brown[100],
